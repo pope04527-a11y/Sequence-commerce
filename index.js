@@ -123,7 +123,7 @@ try {
 // -----------------------------
 // Replace the DB name at the end of the URI if you want a different default database.
 // WARNING: credentials are embedded in this file as requested.
-const MONGODB_URI = 'mongodb+srv://Sequence:Mark075555@opts.ix4lknk.mongodb.net/mydb?retryWrites=true&w=majority';
+const MONGODB_URI = 'mongodb+srv://stack6649_db_user:16c9CABMzTN42Y7I@keymuse.ylgdrel.mongodb.net/mydb?retryWrites=true&w=majority';
 
 if (!MONGODB_URI) {
   console.error('❌ MONGODB_URI is not set. Please update the connection string in this file.');
